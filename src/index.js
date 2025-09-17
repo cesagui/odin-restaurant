@@ -23,6 +23,14 @@ function loadHomeContent(){
     contentDiv.appendChild(image);
     contentDiv.appendChild(descOne);
     contentDiv.appendChild(descTwo);
+
+    // get currentButton
+    const currButton = document.querySelector('.current-button');
+    if (currButton){
+        currButton.classList.remove('current-button');
+    }
+    const homeButton = document.getElementById("home-button");
+    homeButton.classList.add('current-button');
 }
 
 function initializeButtons(){

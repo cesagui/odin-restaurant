@@ -11,4 +11,12 @@ export default function loadPageContent(){
     contentDiv.appendChild(beerLabel);
     contentDiv.appendChild(beerList);
     contentDiv.appendChild(beerList);
+
+    // get currentButton
+    const currButton = document.querySelector('.current-button');
+    if (currButton){
+        currButton.classList.remove('current-button');
+    }
+    const menuButton = document.getElementById("menu-button");
+    menuButton.classList.add('current-button');
 }
