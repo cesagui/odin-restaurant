@@ -62,7 +62,7 @@ body {
 
 #content>img {
     display: flex;
-    height: 300px;
+    height: 400px;
     align-self: center;
 }
 #drink-nav{
@@ -77,12 +77,20 @@ body {
     border: none;
     background: none;
     text-decoration: none;
+    color: var(--secondary-color);
+    margin: 2px;
 }
 
 #drink-nav > *:hover{
     cursor: pointer;
-    text-decoration: underline;
+    transform: translateY(-0.125em);
+    border-bottom: 2px solid currentColor;
+    margin: 0;
 } 
+#drink-nav > .current-button{
+    color: var(--primary-color);
+}
+
 #menu{
     display: flex;
     flex-direction:column;
@@ -116,6 +124,10 @@ h3 {
     font-size: 2em;
     margin-bottom: 0.5em;
 }
+#form-text{
+    align-self: center;
+    text-align: centerl
+}
 form {
     display: flex;
     flex-direction: column;
@@ -134,4 +146,18 @@ form > * {
 form > div {
     align-self: center;
     text-align: center;
+}
+
+.flex-row {
+    display: flex;
+    justify-content: space-between;
+    width: 66%;
+    align-self: center;
+    align-items: center;
+}
+
+.flex-row > * {
+    height: 2em;
+    font-size: 1.75em;
+    font-family: 'DM Serif Text', serif;
 }

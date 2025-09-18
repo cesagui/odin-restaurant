@@ -6,6 +6,7 @@ export default function loadPageContent(){
     contentDiv.appendChild(title);
 
     const desc = document.createElement('div');
+    desc.id = "form-text";
     desc.textContent = 'Thank you for reaching out to Legend Has It. Please take a minute and fill out the form below to give us a better understanding of how we can help.';
     contentDiv.appendChild(desc);
 

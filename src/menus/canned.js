@@ -19,4 +19,11 @@ export default function loadMenu(){
             }
         menu.appendChild(newBeer);
     }
+    const drinkNav = document.getElementById('drink-nav');
+    const currButton = drinkNav.querySelector('.current-button');
+    if (currButton){
+        currButton.classList.remove('current-button');
+    }
+    const cannedButton = document.getElementById('canned-button');
+    cannedButton.classList.add('current-button');
 }
