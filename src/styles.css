@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
 :root{
     --background-color:#FDF7F2;
@@ -12,6 +12,7 @@ html, body{
     height: 100vh;
     width: 100vw;
     background-color: var(--background-color);
+    font-family: 'Open Sans', sans-serif;
 }
 
 body {
@@ -21,7 +22,7 @@ body {
         "nav content";
 }
 
-nav {
+#sidebar {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -34,13 +35,12 @@ nav {
 
 #content {
     grid-area: content;
-
     padding: 2em;
     display: flex;
     flex-direction: column;
 }
 
-nav > button {
+#sidebar > button {
     padding: 0;
     background: none;
     font-size: 2.5em;
@@ -49,10 +49,11 @@ nav > button {
     border: none;
     color: var(--secondary-color);
 }
-.current-button {
+
+#sidebar > .current-button {
     color: var(--primary-color);
 }
-button:hover {
+#sidebar>button:hover {
     transform: translateX(0.5em);
     /* padding-left: 2em; */
     font-style:italic;
@@ -63,4 +64,74 @@ button:hover {
     display: flex;
     height: 300px;
     align-self: center;
+}
+#drink-nav{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1em;
+}
+#drink-nav > * {
+    font-family: 'DM Serif Text', serif;
+    font-size: 1.5em;
+    border: none;
+    background: none;
+    text-decoration: none;
+}
+
+#drink-nav > *:hover{
+    cursor: pointer;
+    text-decoration: underline;
+} 
+#menu{
+    display: flex;
+    flex-direction:column;
+    padding: 1em;
+    flex-wrap:wrap;
+    gap: 1em;
+    
+}
+.entry {
+    color: var(--background-color);
+    background-color:var(--secondary-color);
+    padding: 1em;
+    border-radius: 4px;
+    /* width: 11em; */
+    font-size: 1em;
+    font-weight: 400;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.entry>*:first-child{
+    font-weight: bold;
+    font-size: 1.5em;
+}
+
+h3 {
+    align-self: center;
+    font-family: 'DM Serif Text', serif;
+    font-weight: 400;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    margin-top: 1em;
+}
+
+form > * {
+    width: 50%;
+    padding: 0.5em;
+    font-size: 0.75em;
+    font-family: 'Open Sans', serif;
+}
+form > div {
+    align-self: center;
+    text-align: center;
 }

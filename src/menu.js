@@ -1,16 +1,38 @@
+import loadBeerMenu from './menus/beer.js'
+import loadCannedMenu from './menus/canned.js'
+import loadWineMenu from './menus/wine.js'
+
 export default function loadPageContent(){
     const contentDiv = document.getElementById('content');
     contentDiv.innerHTML = '';
-    const beerLabel = document.createElement('h3');
-    beerLabel.textContent = 'Beer';
-    const beerList = document.createElement('ul');
     
-    let beerEntry = document.createElement('li');
-    beerEntry.textContent = 'something';
-    beerList.appendChild(beerEntry);
-    contentDiv.appendChild(beerLabel);
-    contentDiv.appendChild(beerList);
-    contentDiv.appendChild(beerList);
+    const drinkNav = document.createElement('nav');
+    drinkNav.id = 'drink-nav';
+
+    const beerButton = document.createElement('button');
+    beerButton.id = 'beer-button';
+    beerButton.textContent = 'BEER'
+    beerButton.addEventListener('click', loadBeerMenu);
+    drinkNav.appendChild(beerButton);
+
+    const cannedButton = document.createElement('button');
+    cannedButton.id = 'canned-button';
+    cannedButton.textContent = 'CANNED'
+    cannedButton.addEventListener('click', loadCannedMenu);
+    drinkNav.appendChild(cannedButton);
+
+    const wineButton = document.createElement('button');
+    wineButton.id = 'wine-button';
+    wineButton.textContent = 'WINE';
+    wineButton.addEventListener('click', loadWineMenu);
+    drinkNav.appendChild(wineButton);
+
+
+    contentDiv.appendChild(drinkNav);
+
+    const menuField = document.createElement('div');
+    menuField.id = 'menu';
+    contentDiv.appendChild(menuField);
 
     // get currentButton
     const currButton = document.querySelector('.current-button');
